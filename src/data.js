@@ -3,9 +3,9 @@
    Text that differs by language lives in src/i18n.js.
    ===================================================================== */
 
-// Sign-up form endpoint. Leave '' to only log the payload (dev mode).
-// '/api/lead' is proxied to the CRM by vercel.json (no CORS needed).
-const ENDPOINT_URL = '';
+// Sign-up form endpoint: the Vercel function api/lead.js, which forwards to the CRM
+// (crm.matematikamarkazi.uz) with the token. Set to '' to only log the payload (dev).
+const ENDPOINT_URL = '/api/lead';
 
 const LINKS = {
   telegram: 'https://t.me/MatematikaMarkaziSamarqand',

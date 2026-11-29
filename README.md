@@ -17,7 +17,7 @@ Static HTML/CSS/JS, no framework, no npm dependencies. Uzbek is pre-rendered; Ru
 | Original files as received | `brand/` |
 
 - **Results:** `RESULTS` in `src/data.js`. To publish 2026, replace `'2026': null` with the same shape as 2025.
-- **Form:** all sending goes through `submitLead(payload)` in `src/app.js`, which posts JSON to `ENDPOINT_URL` (`src/data.js`). While `ENDPOINT_URL` is empty it only logs the payload.
+- **Form:** all sending goes through `submitLead(payload)` in `src/app.js`. It posts JSON to `ENDPOINT_URL` (`/api/lead`). The Vercel function `api/lead.js` checks the request came from the site, validates it, and forwards it to the CRM (`POST https://crm.matematikamarkazi.uz/api/veb-sayt/lid/`, repo `Akooo1/math_cntr_crm`) with the token. In the CRM, a new phone becomes a lead in "Yangi" with source "Veb-sayt"; a repeat becomes a note on the open lead. If the CRM is unreachable, the form shows an error and asks the parent to call.
   Payload: `{ parent_name, phone: "+998901234567", grade: 2|3|4, branch: "dagbetskiy"|"pavarot"|"qorasuv", comment, language: "uz"|"ru", source: "website" }`.
 
 ## Build
@@ -38,7 +38,7 @@ Vercel runs the strict build (`vercel.json`), so a deploy cannot go out with pla
 
 ## Deploy (Vercel + ahost.uz DNS)
 
-1. Import the repo in Vercel and add the domains `matematikamarkazi.uz` and `www.matematikamarkazi.uz`.
+1. Import the repo in Vercel. Under Environment Variables, set `WEBSITE_LEAD_TOKEN` to the same value as on the CRM's Railway `web` service (see the CRM's `docs/deploy-railway.md` §5a). Add the domains `matematikamarkazi.uz` and `www.matematikamarkazi.uz`.
 2. At ahost.uz DNS, for the main domain only:
    - `@` → **A** `76.76.21.21`
    - `www` → **CNAME** `cname.vercel-dns.com`
