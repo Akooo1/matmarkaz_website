@@ -59,11 +59,11 @@ const I18N = {
       lead: "2-, 3- va 4-sinf o'quvchilari uchun tayyorlov kurslari.",
       grade: "{g}-sinf",
       tags: { 2: "Eng erta start", 3: "Mustahkam poydevor", 4: "Imtihon yili" },
-      meta: { duration: "Davomiyligi", schedule: "Dars jadvali", price: "Narxi", teacher: "O'qituvchi" },
+      meta: { duration: "Davomiyligi", schedule: "Dars jadvali", teacher: "O'qituvchi" },
       details: {
-        2: { duration: "[DURATION]", schedule: "[SCHEDULE]", price: "[PRICE]", teacher: "[TEACHER]" },
-        3: { duration: "[DURATION]", schedule: "[SCHEDULE]", price: "[PRICE]", teacher: "[TEACHER]" },
-        4: { duration: "[DURATION]", schedule: "[SCHEDULE]", price: "[PRICE]", teacher: "[TEACHER]" }
+        2: { duration: "[DURATION]", schedule: "[SCHEDULE]", teacher: "[TEACHER]" },
+        3: { duration: "[DURATION]", schedule: "[SCHEDULE]", teacher: "[TEACHER]" },
+        4: { duration: "[DURATION]", schedule: "[SCHEDULE]", teacher: "[TEACHER]" }
       },
       cta: "{g}-sinfga yozilish"
     },
@@ -172,11 +172,11 @@ const I18N = {
       lead: "Подготовительные курсы для учеников 2, 3 и 4 классов.",
       grade: "{g} класс",
       tags: { 2: "Самый ранний старт", 3: "Крепкая база", 4: "Год экзамена" },
-      meta: { duration: "Длительность", schedule: "Расписание", price: "Стоимость", teacher: "Преподаватель" },
+      meta: { duration: "Длительность", schedule: "Расписание", teacher: "Преподаватель" },
       details: {
-        2: { duration: "[DURATION]", schedule: "[SCHEDULE]", price: "[PRICE]", teacher: "[TEACHER]" },
-        3: { duration: "[DURATION]", schedule: "[SCHEDULE]", price: "[PRICE]", teacher: "[TEACHER]" },
-        4: { duration: "[DURATION]", schedule: "[SCHEDULE]", price: "[PRICE]", teacher: "[TEACHER]" }
+        2: { duration: "[DURATION]", schedule: "[SCHEDULE]", teacher: "[TEACHER]" },
+        3: { duration: "[DURATION]", schedule: "[SCHEDULE]", teacher: "[TEACHER]" },
+        4: { duration: "[DURATION]", schedule: "[SCHEDULE]", teacher: "[TEACHER]" }
       },
       cta: "Записаться в {g} класс"
     },
