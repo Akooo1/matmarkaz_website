@@ -1,0 +1,356 @@
+<!doctype html>
+<html lang="uz">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>{{t:meta.title}}</title>
+<meta name="description" content="{{t:meta.description}}">
+<link rel="canonical" href="https://matematikamarkazi.uz/">
+<meta name="theme-color" content="#19199a">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Matematika Markazi">
+<meta property="og:title" content="{{t:meta.title}}">
+<meta property="og:description" content="{{t:meta.description}}">
+<meta property="og:url" content="https://matematikamarkazi.uz/">
+<meta property="og:image" content="https://matematikamarkazi.uz/assets/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="uz_UZ">
+<meta property="og:locale:alternate" content="ru_RU">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/assets/mark.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="preload" href="/fonts/montserrat-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/golos-text-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<script>
+/* decide the hero mode before first paint (avoids a layout jump) */
+(function () {
+  var d = document.documentElement, c = ' js';
+  try {
+    var rm = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if (rm) c += ' rm';
+    if (!rm) {
+      var cv = document.createElement('canvas');
+      var gl = cv.getContext('webgl2') || cv.getContext('webgl') || cv.getContext('experimental-webgl');
+      if (gl) { c += ' gl'; var x = gl.getExtension('WEBGL_lose_context'); if (x) x.loseContext(); }
+    }
+  } catch (e) {}
+  d.className += c;
+})();
+</script>
+<style>/*INLINE_CSS*/</style>
+<script type="application/ld+json">{{jsonld}}</script>
+</head>
+<body>
+<a class="skip" href="#signup" data-i18n="hero.cta">{{t:hero.cta}}</a>
+
+<header class="hdr" id="hdr">
+  <div class="hdr-in">
+    <a class="logo" href="#top" data-i18n-attr="aria-label=nav.home" aria-label="{{t:nav.home}}">
+      {{svg:mark}}
+      <span class="logo-name"><span class="b1">MATEMATIKA</span><span class="b2">MARKAZI</span></span>
+    </a>
+    <div class="hdr-right">
+      <button type="button" class="hdr-call" data-open-call>{{i:phone}}<span data-i18n="nav.call">{{t:nav.call}}</span></button>
+      <a class="btn btn-royal btn-sm hdr-signup" href="#signup" data-i18n="nav.signup">{{t:nav.signup}}</a>
+      <div class="lang" role="group" data-i18n-attr="aria-label=nav.langLabel" aria-label="{{t:nav.langLabel}}">
+        <button type="button" data-lang="uz" aria-pressed="true">UZ</button>
+        <button type="button" data-lang="ru" aria-pressed="false">RU</button>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero" id="hero" data-i18n-attr="aria-label=hero.path" aria-label="{{t:hero.path}}">
+  <div class="stage" id="stage">
+
+    <div class="scene-static" id="scene-static">
+      <div class="ss-box">
+        <svg viewBox="0 0 360 520" aria-hidden="true">
+          <path d="M52 96l6 6-6 6-6-6zM36 196l6 6-6 6-6-6zM300 146l5 5-5 5-5-5z" fill="#9cb4f7"/>
+          <path d="M328 298l7 7-7 7-7-7zM316 468l6 6-6 6-6-6z" fill="#ffffff"/>
+          <polygon points="102,150 178,188 178,204 102,166" fill="#4968d7"/><polygon points="178,188 254,150 254,166 178,204" fill="#2f45b8"/><polygon points="178,112 254,150 178,188 102,150" fill="#ffffff"/>
+          <polygon points="185.7,182 203.7,191 203.7,200 185.7,191" fill="#4968d7"/><polygon points="203.7,191 221.7,182 221.7,191 203.7,200" fill="#2f45b8"/><polygon points="203.7,173 221.7,182 203.7,191 185.7,182" fill="#ffffff"/>
+          <polygon points="211.3,208 229.3,217 229.3,226 211.3,217" fill="#4968d7"/><polygon points="229.3,217 247.3,208 247.3,217 229.3,226" fill="#2f45b8"/><polygon points="229.3,199 247.3,208 229.3,217 211.3,208" fill="#ffffff"/>
+          <polygon points="199,228 255,256 255,272 199,244" fill="#4968d7"/><polygon points="255,256 311,228 311,244 255,272" fill="#2f45b8"/><polygon points="255,200 311,228 255,256 199,228" fill="#ffffff"/>
+          <polygon points="187,259.7 205,268.7 205,277.7 187,268.7" fill="#4968d7"/><polygon points="205,268.7 223,259.7 223,268.7 205,277.7" fill="#2f45b8"/><polygon points="205,250.7 223,259.7 205,268.7 187,259.7" fill="#ffffff"/>
+          <polygon points="137,285.3 155,294.3 155,303.3 137,294.3" fill="#4968d7"/><polygon points="155,294.3 173,285.3 173,294.3 155,303.3" fill="#2f45b8"/><polygon points="155,276.3 173,285.3 155,294.3 137,285.3" fill="#ffffff"/>
+          <polygon points="49,305 105,333 105,349 49,321" fill="#4968d7"/><polygon points="105,333 161,305 161,321 105,349" fill="#2f45b8"/><polygon points="105,277 161,305 105,333 49,305" fill="#ffffff"/>
+          <polygon points="137,336.7 155,345.7 155,354.7 137,345.7" fill="#4968d7"/><polygon points="155,345.7 173,336.7 173,345.7 155,354.7" fill="#2f45b8"/><polygon points="155,327.7 173,336.7 155,345.7 137,336.7" fill="#ffffff"/>
+          <polygon points="187,362.3 205,371.3 205,380.3 187,371.3" fill="#4968d7"/><polygon points="205,371.3 223,362.3 223,371.3 205,380.3" fill="#2f45b8"/><polygon points="205,353.3 223,362.3 205,371.3 187,362.3" fill="#ffffff"/>
+          <polygon points="199,382 255,410 255,426 199,398" fill="#4968d7"/><polygon points="255,410 311,382 311,398 255,426" fill="#2f45b8"/><polygon points="255,354 311,382 255,410 199,382" fill="#ffffff"/>
+          <polygon points="185.3,412.3 203.3,421.3 203.3,430.3 185.3,421.3" fill="#4968d7"/><polygon points="203.3,421.3 221.3,412.3 221.3,421.3 203.3,430.3" fill="#2f45b8"/><polygon points="203.3,403.3 221.3,412.3 203.3,421.3 185.3,412.3" fill="#ffffff"/>
+          <polygon points="133.7,436.7 151.7,445.7 151.7,454.7 133.7,445.7" fill="#4968d7"/><polygon points="151.7,445.7 169.7,436.7 169.7,445.7 151.7,454.7" fill="#2f45b8"/><polygon points="151.7,427.7 169.7,436.7 151.7,445.7 133.7,436.7" fill="#ffffff"/>
+          <polygon points="44,455 100,483 100,499 44,471" fill="#4968d7"/><polygon points="100,483 156,455 156,471 100,499" fill="#2f45b8"/><polygon points="100,427 156,455 100,483 44,455" fill="#ffffff"/>
+          <polygon points="144,120 178,137 178,167 144,150" fill="#ffffff"/><polygon points="178,137 212,120 212,150 178,167" fill="#e3e9fb"/><polygon points="178,103 212,120 178,137 144,120" fill="#4968d7"/>
+          <polygon points="144,120 178,86 178,137" fill="#2a2aa8"/><polygon points="178,137 178,86 212,120" fill="#19199a"/>
+          <polygon points="165,144 173,148 173,164 165,160" fill="#19199a"/>
+          <ellipse cx="100" cy="455" rx="13" ry="6.5" fill="#9cb4f7"/><ellipse cx="255" cy="382" rx="13" ry="6.5" fill="#9cb4f7"/><ellipse cx="105" cy="305" rx="13" ry="6.5" fill="#9cb4f7"/><ellipse cx="255" cy="228" rx="13" ry="6.5" fill="#9cb4f7"/>
+          <g transform="translate(232 46) rotate(-8) scale(0.54)">{{svg:markInner}}</g>
+        </svg>
+        <!--each:milestones-->
+        <button type="button" class="ms ms-static" style="left:{{m.sx}}%;top:{{m.sy}}%" data-ms="{{m.i}}" data-i18n-attr="aria-label=ms.{{m.id}}.label" aria-label="{{t:ms.{{m.id}}.label}}"><span class="ms-dot">{{m.n}}</span><span data-i18n="ms.{{m.id}}.short">{{t:ms.{{m.id}}.short}}</span></button>
+        <!--/each-->
+      </div>
+    </div>
+
+    <canvas class="scene-gl" id="gl" aria-hidden="true"></canvas>
+
+    <div class="ms-layer" id="ms-layer">
+      <!--each:milestones-->
+      <button type="button" class="ms ms-3d{{m.cls}}" data-ms="{{m.i}}" tabindex="-1"><span class="ms-dot">{{m.n}}</span><span class="ms-txt" data-i18n="ms.{{m.id}}.label">{{t:ms.{{m.id}}.label}}</span></button>
+      <!--/each-->
+    </div>
+
+    <div class="hero-copy" id="hero-copy">
+      <div class="hero-top">
+        <p class="kicker">{{i:mega}}<span data-i18n="hero.kicker">{{t:hero.kicker}}</span></p>
+        <h1 class="h1"><span data-i18n="hero.h1a">{{t:hero.h1a}}</span><span class="brand"><span class="b1">MATEMATIKA </span><span class="b2">MARKAZI</span></span><span data-i18n="hero.h1b">{{t:hero.h1b}}</span></h1>
+      </div>
+      <div class="hero-ctas" id="hero-ctas">
+        <a class="btn btn-accent btn-lg" href="#signup"><span data-i18n="hero.cta">{{t:hero.cta}}</span>{{i:arrow}}</a>
+        <button type="button" class="btn btn-ghost btn-lg" data-open-call>{{i:phone}}<span data-i18n="hero.call">{{t:hero.call}}</span></button>
+      </div>
+      <div class="proof">
+        <p class="proof-t" data-i18n="hero.proofTitle">{{t:hero.proofTitle}}</p>
+        <div><p class="proof-n">{{n:pm}}</p><p class="proof-l" data-i18n="hero.proof.pm">{{t:hero.proof.pm}}</p></div>
+        <div><p class="proof-n">{{n:alx}}</p><p class="proof-l" data-i18n="hero.proof.alx">{{t:hero.proof.alx}}</p></div>
+        <div><p class="proof-n">{{n:ixt}}</p><p class="proof-l" data-i18n="hero.proof.ixt">{{t:hero.proof.ixt}}</p></div>
+      </div>
+    </div>
+
+    <div class="rail" aria-hidden="true"><div class="rail-fill" id="rail-fill"></div></div>
+    <div class="hint" id="hint" aria-hidden="true">{{i:mouse}}<span data-i18n="hero.hint">{{t:hero.hint}}</span></div>
+
+    <div class="ms-card" id="ms-card" role="dialog" aria-labelledby="ms-card-title" hidden>
+      <button type="button" class="icon-btn ms-close" id="ms-close" data-i18n-attr="aria-label=ms.close" aria-label="{{t:ms.close}}">{{i:close}}</button>
+      <p class="ms-step" id="ms-card-step"></p>
+      <h2 class="ms-title" id="ms-card-title"></h2>
+      <p class="ms-text" id="ms-card-text"></p>
+      <a class="btn btn-accent" href="#signup" id="ms-card-cta" data-i18n="ms.cta">{{t:ms.cta}}</a>
+    </div>
+  </div>
+</section>
+
+<section class="banner" data-i18n-attr="aria-label=banner.b" aria-label="{{t:banner.b}}">
+  <div class="banner-in">
+    <span class="live" aria-hidden="true"></span>
+    <p class="banner-txt"><span data-i18n="banner.a">{{t:banner.a}}</span> — <strong data-i18n="banner.b">{{t:banner.b}}</strong></p>
+    <a class="banner-link" href="#signup"><span data-i18n="banner.link">{{t:banner.link}}</span>{{i:arrow}}</a>
+  </div>
+</section>
+
+<section class="sec res" id="results" data-anchor>
+  <div class="wrap">
+    <div class="res-head">
+      <div data-reveal>
+        <h2 class="h2" data-i18n="results.title">{{t:results.title}}</h2>
+        <p class="lead" data-i18n="results.lead">{{t:results.lead}}</p>
+      </div>
+      <div class="seg" role="group" data-i18n-attr="aria-label=results.yearsLabel" aria-label="{{t:results.yearsLabel}}">
+        <!--each:years-->
+        <button type="button" data-year="{{y}}" aria-pressed="{{y.pressed}}">{{y}}</button>
+        <!--/each-->
+      </div>
+    </div>
+    <div id="res-body">{{results}}</div>
+    <div class="res-cta" data-reveal>
+      <p data-i18n="results.ctaText">{{t:results.ctaText}}</p>
+      <a class="btn btn-accent" href="#signup" data-i18n="results.cta">{{t:results.cta}}</a>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="photos" data-anchor>
+  <div class="wrap">
+    <div data-reveal>
+      <h2 class="h2" data-i18n="photos.title">{{t:photos.title}}</h2>
+      <p class="lead" data-i18n="photos.lead">{{t:photos.lead}}</p>
+    </div>
+    <div class="gal">
+      <!--each:photos-->
+      <figure class="ph">{{p.picture}}<figcaption data-i18n="photos.captions.{{p.i}}">{{t:photos.captions.{{p.i}}}}</figcaption></figure>
+      <!--/each-->
+    </div>
+    <p class="swipe"><span data-i18n="photos.swipe">{{t:photos.swipe}}</span>{{i:arrow}}</p>
+  </div>
+</section>
+
+<section class="sec pale" id="courses" data-anchor>
+  <div class="wrap">
+    <div data-reveal>
+      <h2 class="h2" data-i18n="courses.title">{{t:courses.title}}</h2>
+      <p class="lead" data-i18n="courses.lead">{{t:courses.lead}}</p>
+    </div>
+    <div class="courses">
+      <!--each:grades-->
+      <article class="course" data-reveal>
+        <div class="course-top">
+          <div class="gt{{g.cls}}" aria-hidden="true">{{g}}</div>
+          <div>
+            <h3 class="course-h" data-i18n="courses.grade" data-g="{{g}}">{{tg:courses.grade:{{g}}}}</h3>
+            <p class="tag" data-i18n="courses.tags.{{g}}">{{t:courses.tags.{{g}}}}</p>
+          </div>
+        </div>
+        <dl class="meta">
+          <div class="meta-row"><dt data-i18n="courses.meta.duration">{{t:courses.meta.duration}}</dt><dd data-i18n="courses.details.{{g}}.duration">{{t:courses.details.{{g}}.duration}}</dd></div>
+          <div class="meta-row"><dt data-i18n="courses.meta.schedule">{{t:courses.meta.schedule}}</dt><dd data-i18n="courses.details.{{g}}.schedule">{{t:courses.details.{{g}}.schedule}}</dd></div>
+          <div class="meta-row"><dt data-i18n="courses.meta.price">{{t:courses.meta.price}}</dt><dd data-i18n="courses.details.{{g}}.price">{{t:courses.details.{{g}}.price}}</dd></div>
+          <div class="meta-row"><dt data-i18n="courses.meta.teacher">{{t:courses.meta.teacher}}</dt><dd data-i18n="courses.details.{{g}}.teacher">{{t:courses.details.{{g}}.teacher}}</dd></div>
+        </dl>
+        <a class="btn btn-royal" href="#signup" data-pick-grade="{{g}}" data-i18n="courses.cta" data-g="{{g}}">{{tg:courses.cta:{{g}}}}</a>
+      </article>
+      <!--/each-->
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="branches" data-anchor>
+  <div class="wrap">
+    <div data-reveal>
+      <h2 class="h2" data-i18n="branches.title">{{t:branches.title}}</h2>
+      <p class="lead" data-i18n="branches.lead">{{t:branches.lead}}</p>
+    </div>
+    <div class="branches">
+      <!--each:branches-->
+      <article class="br" data-reveal>
+        <div class="br-head">
+          <span class="br-pin" aria-hidden="true">{{i:pin}}</span>
+          <div>
+            <h3 class="br-name" data-i18n="branches.items.{{b.id}}.name">{{t:branches.items.{{b.id}}.name}}</h3>
+            <p class="br-land" data-i18n="branches.items.{{b.id}}.land">{{t:branches.items.{{b.id}}.land}}</p>
+          </div>
+        </div>
+        <a class="br-phone" href="tel:{{b.phone}}">{{b.phoneDisplay}}</a>
+        <div class="br-acts">
+          <a class="btn btn-royal btn-sm br-call" href="tel:{{b.phone}}">{{i:phone}}<span data-i18n="branches.call">{{t:branches.call}}</span></a>
+          <a class="btn btn-ghost btn-sm" href="https://t.me/{{b.tg}}" target="_blank" rel="noopener">{{i:tg}}<span data-i18n="branches.telegram">{{t:branches.telegram}}</span></a>
+          <a class="btn btn-ghost btn-sm" href="{{b.map}}" target="_blank" rel="noopener">{{i:pin}}<span data-i18n="branches.map">{{t:branches.map}}</span></a>
+        </div>
+        <p class="br-tg">Telegram: @{{b.tg}}</p>
+      </article>
+      <!--/each-->
+    </div>
+  </div>
+</section>
+
+<section class="sec pale" id="signup" data-anchor>
+  <div class="wrap form-grid">
+    <div class="form-intro" data-reveal>
+      <h2 class="h2" data-i18n="form.title">{{t:form.title}}</h2>
+      <p class="lead" data-i18n="form.lead">{{t:form.lead}}</p>
+    </div>
+
+    <div class="fcard">
+      <form class="form" id="lead-form" novalidate>
+        <div class="field">
+          <label class="lbl" for="f-name" data-i18n="form.name">{{t:form.name}}</label>
+          <input id="f-name" class="inp" type="text" name="name" autocomplete="name" maxlength="80" data-i18n-attr="placeholder=form.namePh" placeholder="{{t:form.namePh}}" aria-describedby="f-name-err">
+          <p class="err" id="f-name-err" hidden>{{i:alert}}<span data-i18n="form.errors.name">{{t:form.errors.name}}</span></p>
+        </div>
+        <div class="field">
+          <label class="lbl" for="f-phone" data-i18n="form.phone">{{t:form.phone}}</label>
+          <input id="f-phone" class="inp" type="tel" name="phone" inputmode="tel" autocomplete="tel" value="+998 " maxlength="17" placeholder="+998 90 123 45 67" aria-describedby="f-phone-err">
+          <p class="err" id="f-phone-err" hidden>{{i:alert}}<span data-i18n="form.errors.phone">{{t:form.errors.phone}}</span></p>
+        </div>
+        <fieldset class="field" aria-describedby="f-grade-err">
+          <legend class="lbl" data-i18n="form.grade">{{t:form.grade}}</legend>
+          <div class="opts">
+            <!--each:grades-->
+            <label class="opt"><input type="radio" name="grade" id="f-grade-{{g}}" value="{{g}}"><span class="opt-box" data-i18n="form.gradeOpt" data-g="{{g}}">{{tg:form.gradeOpt:{{g}}}}</span></label>
+            <!--/each-->
+          </div>
+          <p class="err" id="f-grade-err" hidden>{{i:alert}}<span data-i18n="form.errors.grade">{{t:form.errors.grade}}</span></p>
+        </fieldset>
+        <fieldset class="field" aria-describedby="f-branch-err">
+          <legend class="lbl" data-i18n="form.branch">{{t:form.branch}}</legend>
+          <div class="bopts">
+            <!--each:branches-->
+            <label class="opt bopt"><input type="radio" name="branch" id="f-branch-{{b.i}}" value="{{b.id}}"><span class="opt-box"><span data-i18n="branches.items.{{b.id}}.name">{{t:branches.items.{{b.id}}.name}}</span><span class="opt-sub" data-i18n="branches.items.{{b.id}}.land">{{t:branches.items.{{b.id}}.land}}</span></span></label>
+            <!--/each-->
+          </div>
+          <p class="err" id="f-branch-err" hidden>{{i:alert}}<span data-i18n="form.errors.branch">{{t:form.errors.branch}}</span></p>
+        </fieldset>
+        <div class="field">
+          <label class="lbl" for="f-comment"><span data-i18n="form.comment">{{t:form.comment}}</span> <small>(<span data-i18n="form.optional">{{t:form.optional}}</span>)</small></label>
+          <textarea id="f-comment" class="inp ta" name="comment" rows="3" maxlength="1000" data-i18n-attr="placeholder=form.commentPh" placeholder="{{t:form.commentPh}}"></textarea>
+        </div>
+        <div class="hp" aria-hidden="true"><label>Website <input type="text" name="website" tabindex="-1" autocomplete="off"></label></div>
+        <p class="err err-send" id="f-send-err" role="alert" hidden><span data-i18n="form.errors.send">{{t:form.errors.send}}</span></p>
+        <button type="submit" class="btn btn-accent btn-lg submit" id="f-submit"><span id="f-submit-label" data-i18n="form.submit">{{t:form.submit}}</span></button>
+      </form>
+
+      <div class="ok" id="lead-ok" role="status" hidden>
+        <span class="ok-ico" aria-hidden="true">{{i:check}}</span>
+        <h3 class="ok-t" data-i18n="form.okTitle">{{t:form.okTitle}}</h3>
+        <p class="ok-s" data-i18n="form.okSub">{{t:form.okSub}}</p>
+        <a class="btn btn-royal btn-lg" id="ok-call" href="#">{{i:phone}}<span id="ok-phone"></span></a>
+        <p class="ok-s" id="ok-branch"></p>
+        <button type="button" class="link-btn" id="ok-again" data-i18n="form.again">{{t:form.again}}</button>
+      </div>
+    </div>
+
+    <div class="quick" data-reveal>
+      <p class="quick-t" data-i18n="form.quick">{{t:form.quick}}</p>
+      <p class="quick-s" data-i18n="form.quickSub">{{t:form.quickSub}}</p>
+      <ul class="quick-list">
+        <!--each:branches-->
+        <li><a class="quick-row" href="tel:{{b.phone}}"><span class="quick-ico" aria-hidden="true">{{i:phone}}</span><span><span class="quick-name" data-i18n="branches.items.{{b.id}}.name">{{t:branches.items.{{b.id}}.name}}</span><span class="quick-num">{{b.phoneDisplay}}</span></span></a></li>
+        <!--/each-->
+      </ul>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="ft">
+  <div class="wrap ft-grid">
+    <div>
+      <a class="logo logo-lg" href="#top" data-i18n-attr="aria-label=nav.home" aria-label="{{t:nav.home}}">
+        {{svg:mark}}
+        <span class="logo-name"><span class="b1">MATEMATIKA</span><span class="b2">MARKAZI</span></span>
+      </a>
+      <p class="ft-note" data-i18n="footer.about">{{t:footer.about}}</p>
+    </div>
+    <div>
+      <h2 class="ft-h" data-i18n="footer.follow">{{t:footer.follow}}</h2>
+      <ul class="ft-list">
+        <li><a class="ft-link" href="{{link:telegram}}" target="_blank" rel="noopener">{{i:tg}}<span data-i18n="footer.tg">{{t:footer.tg}}</span></a></li>
+        <li><a class="ft-link" href="{{link:instagram}}" target="_blank" rel="noopener">{{i:ig}}<span>Instagram</span></a></li>
+      </ul>
+    </div>
+    <div>
+      <h2 class="ft-h" data-i18n="footer.contacts">{{t:footer.contacts}}</h2>
+      <ul class="ft-list">
+        <!--each:branches-->
+        <li><a class="ft-link" href="tel:{{b.phone}}">{{i:phone}}<span>{{b.phoneDisplay}}</span></a><span class="ft-sub" data-i18n="branches.items.{{b.id}}.name">{{t:branches.items.{{b.id}}.name}}</span></li>
+        <!--/each-->
+      </ul>
+    </div>
+  </div>
+  <div class="wrap"><p class="ft-bottom">© {{year}} <span data-i18n="footer.rights">{{t:footer.rights}}</span></p></div>
+</footer>
+
+<div class="bar" id="bar">
+  <a class="btn btn-accent" href="#signup" data-i18n="bar.signup">{{t:bar.signup}}</a>
+  <button type="button" class="btn btn-ghost" data-open-call>{{i:phone}}<span data-i18n="bar.call">{{t:bar.call}}</span></button>
+</div>
+
+<div class="sheet-bg" id="sheet" hidden>
+  <div class="sheet" role="dialog" aria-modal="true" aria-labelledby="sheet-t">
+    <div class="sheet-head">
+      <h2 class="sheet-t" id="sheet-t" data-i18n="sheet.title">{{t:sheet.title}}</h2>
+      <button type="button" class="icon-btn" id="sheet-close" data-i18n-attr="aria-label=sheet.close" aria-label="{{t:sheet.close}}">{{i:close}}</button>
+    </div>
+    <ul>
+      <!--each:branches-->
+      <li><a class="sheet-row" href="tel:{{b.phone}}"><span class="quick-ico" aria-hidden="true">{{i:phone}}</span><span class="sheet-txt"><span class="quick-name" data-i18n="branches.items.{{b.id}}.name">{{t:branches.items.{{b.id}}.name}}</span><span class="sheet-land" data-i18n="branches.items.{{b.id}}.land">{{t:branches.items.{{b.id}}.land}}</span></span><span class="sheet-num">{{b.phoneDisplay}}</span></a></li>
+      <!--/each-->
+    </ul>
+  </div>
+</div>
+
+<script src="/{{asset:app.js}}" defer></script>
+</body>
+</html>

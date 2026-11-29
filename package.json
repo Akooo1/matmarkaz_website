@@ -1,0 +1,11 @@
+{
+  "name": "matematikamarkazi-website",
+  "private": true,
+  "description": "One-page site for MATEMATIKA MARKAZI, Samarkand — matematikamarkazi.uz",
+  "scripts": {
+    "build": "node build.cjs",
+    "build:prod": "node build.cjs --strict",
+    "serve": "node build.cjs && python3 -m http.server 8080 --directory dist"
+  },
+  "engines": { "node": ">=18" }
+}

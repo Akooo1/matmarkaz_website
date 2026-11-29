@@ -1,0 +1,52 @@
+# matematikamarkazi.uz
+
+One-page site for **MATEMATIKA MARKAZI** (Samarkand): sign-ups for grades 2–4.
+Static HTML/CSS/JS, no framework, no npm dependencies. Uzbek is pre-rendered; Russian switches in place.
+
+## Where to edit
+
+| What | File |
+|---|---|
+| Every visible string (UZ + RU) | `src/i18n.js` |
+| Phones, Telegram, map links, results, photos, form endpoint | `src/data.js` |
+| Page structure | `src/index.html` |
+| Styles | `src/styles.css` |
+| Behaviour, form, 3D hero | `src/app.js` |
+| Photos (WebP + JPEG, 640 px and full size) | `public/assets/photos/` |
+| Logo mark (vector, traced from the original) | `public/assets/mark.svg` |
+| Original files as received | `brand/` |
+
+- **Results:** `RESULTS` in `src/data.js`. To publish 2026, replace `'2026': null` with the same shape as 2025.
+- **Form:** all sending goes through `submitLead(payload)` in `src/app.js`, which posts JSON to `ENDPOINT_URL` (`src/data.js`). While `ENDPOINT_URL` is empty it only logs the payload.
+  Payload: `{ parent_name, phone: "+998901234567", grade: 2|3|4, branch: "dagbetskiy"|"pavarot"|"qorasuv", comment, language: "uz"|"ru", source: "website" }`.
+
+## Build
+
+```bash
+node build.cjs           # dev build → dist/ (warns about placeholders)
+```
+
+```bash
+node build.cjs --strict  # production build: fails while any [PLACEHOLDER], map link or ENDPOINT_URL is missing
+```
+
+```bash
+python3 -m http.server 8080 --directory dist
+```
+
+Vercel runs the strict build (`vercel.json`), so a deploy cannot go out with placeholders left in.
+
+## Deploy (Vercel + ahost.uz DNS)
+
+1. Import the repo in Vercel and add the domains `matematikamarkazi.uz` and `www.matematikamarkazi.uz`.
+2. At ahost.uz DNS, for the main domain only:
+   - `@` → **A** `76.76.21.21`
+   - `www` → **CNAME** `cname.vercel-dns.com`
+   - Leave the `crm` record and the MX (mail) records unchanged.
+3. `www` redirects to the bare domain (`vercel.json`).
+
+## Notes
+
+- 3D hero: Three.js r149, self-hosted in `public/vendor/` and loaded only after the page is usable. It is skipped with *reduced motion* or without WebGL; the static SVG scene stays. Rendering pauses off-screen and drops to 1× pixels if the device can't hold about 30 fps.
+- Fonts: Montserrat (brand name, headings) and Golos Text (body), self-hosted Latin and Cyrillic subsets.
+- `?lang=ru` opens the Russian version, which is useful for RU-language Instagram posts. The language choice is remembered per device.
