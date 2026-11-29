@@ -191,10 +191,6 @@ a{color:var(--royal)}a:hover{color:var(--navy)}
 .gt-royal{background:var(--royal)}
 .course-h{font-family:Montserrat,sans-serif;font-weight:700;font-size:22px;line-height:1.2;color:var(--ink)}
 .tag{margin-top:2px;font-size:14px;font-weight:600;color:var(--royal)}
-.meta{display:grid}
-.meta-row{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:12px 0;border-top:1px solid var(--line)}
-.meta dt{color:var(--muted);font-size:15px}
-.meta dd{font-weight:600;text-align:right}
 .course .btn{margin-top:auto}
 @media(min-width:1024px){.courses{grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}.course{padding:26px}}
 
