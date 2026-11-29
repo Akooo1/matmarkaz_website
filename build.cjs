@@ -31,7 +31,6 @@ function scan(obj, where) {
   }
 }
 scan(I18N, '');
-for (const [id, url] of Object.entries(data.MAP_URLS)) if (!/^https:\/\//.test(url)) problems.push(`MAP_URLS.${id} is not set`);
 if (!data.ENDPOINT_URL) problems.push('ENDPOINT_URL is empty (form would not send leads)');
 for (const lang of Object.keys(I18N)) {
   (function walk(a, b, p) {

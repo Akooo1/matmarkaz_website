@@ -59,11 +59,11 @@ const I18N = {
       lead: "2-, 3- va 4-sinf o'quvchilari uchun tayyorlov kurslari.",
       grade: "{g}-sinf",
       tags: { 2: "Eng erta start", 3: "Mustahkam poydevor", 4: "Imtihon yili" },
-      meta: { duration: "Davomiyligi", schedule: "Dars jadvali", teacher: "O'qituvchi" },
+      meta: { duration: "Davomiyligi", teacher: "O'qituvchi" },
       details: {
-        2: { duration: "[DURATION]", schedule: "[SCHEDULE]", teacher: "[TEACHER]" },
-        3: { duration: "[DURATION]", schedule: "[SCHEDULE]", teacher: "[TEACHER]" },
-        4: { duration: "[DURATION]", schedule: "[SCHEDULE]", teacher: "[TEACHER]" }
+        2: { duration: "[DURATION]", teacher: "[TEACHER]" },
+        3: { duration: "[DURATION]", teacher: "[TEACHER]" },
+        4: { duration: "[DURATION]", teacher: "[TEACHER]" }
       },
       cta: "{g}-sinfga yozilish"
     },
@@ -72,7 +72,6 @@ const I18N = {
       lead: "Uyingizga yaqin filialni tanlang.",
       call: "Qo'ng'iroq",
       telegram: "Telegram",
-      map: "Xaritada ochish",
       items: {
         dagbetskiy: { name: "Dagbetskiy chorrahasi", land: "Mo'ljal: Eski Xavasi bekati" },
         pavarot: { name: "Pavarot chorrahasi", land: "Mo'ljal: Zafar restorani ro'parasi" },
@@ -172,11 +171,11 @@ const I18N = {
       lead: "Подготовительные курсы для учеников 2, 3 и 4 классов.",
       grade: "{g} класс",
       tags: { 2: "Самый ранний старт", 3: "Крепкая база", 4: "Год экзамена" },
-      meta: { duration: "Длительность", schedule: "Расписание", teacher: "Преподаватель" },
+      meta: { duration: "Длительность", teacher: "Преподаватель" },
       details: {
-        2: { duration: "[DURATION]", schedule: "[SCHEDULE]", teacher: "[TEACHER]" },
-        3: { duration: "[DURATION]", schedule: "[SCHEDULE]", teacher: "[TEACHER]" },
-        4: { duration: "[DURATION]", schedule: "[SCHEDULE]", teacher: "[TEACHER]" }
+        2: { duration: "[DURATION]", teacher: "[TEACHER]" },
+        3: { duration: "[DURATION]", teacher: "[TEACHER]" },
+        4: { duration: "[DURATION]", teacher: "[TEACHER]" }
       },
       cta: "Записаться в {g} класс"
     },
@@ -185,7 +184,6 @@ const I18N = {
       lead: "Выберите филиал рядом с домом.",
       call: "Позвонить",
       telegram: "Telegram",
-      map: "Открыть на карте",
       items: {
         dagbetskiy: { name: "Дагбетский перекрёсток", land: "Ориентир: остановка «Эски Хаваси»" },
         pavarot: { name: "Перекрёсток «Поворот»", land: "Ориентир: напротив ресторана «Зафар»" },

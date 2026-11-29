@@ -12,17 +12,10 @@ const LINKS = {
   instagram: 'https://www.instagram.com/matematikamarkazisam'
 };
 
-// Replace each '#MAP_URL_…' with a real Yandex / Google Maps link.
-const MAP_URLS = {
-  dagbetskiy: '#MAP_URL_DAGBETSKIY',
-  pavarot: '#MAP_URL_PAVAROT',
-  qorasuv: '#MAP_URL_QORASUV'
-};
-
 const BRANCHES = [
-  { id: 'dagbetskiy', phone: '+998976114443', phoneDisplay: '+998 97 611 44 43', tg: 'shakhzod_math', map: MAP_URLS.dagbetskiy },
-  { id: 'pavarot', phone: '+998935426352', phoneDisplay: '+998 93 542 63 52', tg: 'math_javohir', map: MAP_URLS.pavarot },
-  { id: 'qorasuv', phone: '+998994455867', phoneDisplay: '+998 99 445 58 67', tg: 'becmirza', map: MAP_URLS.qorasuv }
+  { id: 'dagbetskiy', phone: '+998976114443', phoneDisplay: '+998 97 611 44 43', tg: 'shakhzod_math' },
+  { id: 'pavarot', phone: '+998935426352', phoneDisplay: '+998 93 542 63 52', tg: 'math_javohir' },
+  { id: 'qorasuv', phone: '+998994455867', phoneDisplay: '+998 99 445 58 67', tg: 'becmirza' }
 ];
 
 // All results. To publish 2026, replace null with the same shape as 2025
@@ -61,4 +54,4 @@ const MILESTONES = [
   { id: 'school', grade: '', sx: 49.4, sy: 16.2 }
 ];
 
-if (typeof module !== 'undefined') module.exports = { ENDPOINT_URL, LINKS, MAP_URLS, BRANCHES, RESULTS, PHOTOS, GRADES, MILESTONES };
+if (typeof module !== 'undefined') module.exports = { ENDPOINT_URL, LINKS, BRANCHES, RESULTS, PHOTOS, GRADES, MILESTONES };

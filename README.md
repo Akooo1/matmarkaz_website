@@ -8,7 +8,7 @@ Static HTML/CSS/JS, no framework, no npm dependencies. Uzbek is pre-rendered; Ru
 | What | File |
 |---|---|
 | Every visible string (UZ + RU) | `src/i18n.js` |
-| Phones, Telegram, map links, results, photos, form endpoint | `src/data.js` |
+| Phones, Telegram, results, photos, form endpoint | `src/data.js` |
 | Page structure | `src/index.html` |
 | Styles | `src/styles.css` |
 | Behaviour, form, 3D hero | `src/app.js` |
@@ -27,7 +27,7 @@ node build.cjs           # dev build → dist/ (warns about placeholders)
 ```
 
 ```bash
-node build.cjs --strict  # production build: fails while any [PLACEHOLDER], map link or ENDPOINT_URL is missing
+node build.cjs --strict  # production build: fails while any [PLACEHOLDER] or ENDPOINT_URL is missing
 ```
 
 ```bash

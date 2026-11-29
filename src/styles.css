@@ -208,8 +208,7 @@ a{color:var(--royal)}a:hover{color:var(--navy)}
 .br-phone{font-family:Montserrat,sans-serif;font-weight:700;font-size:22px;color:var(--navy);text-decoration:none;letter-spacing:.01em}
 .br-phone:hover{color:var(--royal)}
 .br-acts{display:flex;flex-wrap:wrap;gap:8px}
-.br-acts .btn{flex:1 1 130px;white-space:nowrap}
-.br-acts .br-call{flex-basis:100%}
+.br-acts .btn{flex:1 1 120px;white-space:nowrap}
 .br-tg{font-size:14px;color:var(--muted)}
 @media(min-width:1024px){.branches{grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}.br{padding:26px}}
 
