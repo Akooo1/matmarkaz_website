@@ -17,7 +17,7 @@ Static HTML/CSS/JS, no framework, no npm dependencies. Uzbek is pre-rendered; Ru
 | Original files as received | `brand/` |
 
 - **Results:** `RESULTS` in `src/data.js`. To publish 2026, replace `'2026': null` with the same shape as 2025.
-- **Form:** all sending goes through `submitLead(payload)` in `src/app.js`. It posts JSON to `ENDPOINT_URL` (`/api/lead`). The Vercel function `api/lead.js` checks the request came from the site, validates it, and forwards it to the CRM (`POST https://crm.matematikamarkazi.uz/api/veb-sayt/lid/`, repo `Akooo1/math_cntr_crm`) with the token. In the CRM, a new phone becomes a lead in "Yangi" with source "Veb-sayt"; a repeat becomes a note on the open lead. If the CRM is unreachable, the form shows an error and asks the parent to call.
+- **Form:** all sending goes through `submitLead(payload)` in `src/app.js`. It posts JSON to `ENDPOINT_URL` (`/api/lead`). The server's `/api/lead` handler (`server/lead.cjs`) checks the request came from the site, validates it, and forwards it to the CRM (`POST https://crm.matematikamarkazi.uz/api/veb-sayt/lid/`, repo `Akooo1/math_cntr_crm`) with the token. In the CRM, a new phone becomes a lead in "Yangi" with source "Veb-sayt"; a repeat becomes a note on the open lead. If the CRM is unreachable, the form shows an error and asks the parent to call.
   Payload: `{ parent_name, phone: "+998901234567", grade: 2|3|4, branch: "dagbetskiy"|"pavarot"|"qorasuv", comment, language: "uz"|"ru", source: "website" }`.
 
 ## Build
@@ -31,19 +31,21 @@ node build.cjs --strict  # production build: fails while any [PLACEHOLDER] or EN
 ```
 
 ```bash
-python3 -m http.server 8080 --directory dist
+WEBSITE_LEAD_TOKEN=... node server.cjs   # serves dist/ on :8080 and forwards /api/lead to the CRM
 ```
 
-Vercel runs the strict build (`vercel.json`), so a deploy cannot go out with placeholders left in.
+The Dockerfile runs the strict build, so a deploy cannot go out with placeholders left in.
 
-## Deploy (Vercel + ahost.uz DNS)
+## Deploy (Railway, next to the CRM)
 
-1. Import the repo in Vercel. Under Environment Variables, set `WEBSITE_LEAD_TOKEN` to the same value as on the CRM's Railway `web` service (see the CRM's `docs/deploy-railway.md` §5a). Add the domains `matematikamarkazi.uz` and `www.matematikamarkazi.uz`.
-2. At ahost.uz DNS, for the main domain only:
-   - `@` → **A** `76.76.21.21`
-   - `www` → **CNAME** `cname.vercel-dns.com`
-   - Leave the `crm` record and the MX (mail) records unchanged.
-3. `www` redirects to the bare domain (`vercel.json`).
+`server.cjs` is a dependency-free Node server: it serves `dist/` (brotli/gzip, long cache for hashed files), redirects `www` to the bare domain, answers `/healthz`, and forwards `POST /api/lead` to the CRM with `WEBSITE_LEAD_TOKEN`. Railway builds it from `Dockerfile` (`railway.json`).
+
+1. In the CRM's Railway project: **+ Create → GitHub Repo → `Akooo1/matmarkaz_website`**, then name the service `website`.
+2. Variables on `website`:
+   - `WEBSITE_LEAD_TOKEN=${{web.WEBSITE_LEAD_TOKEN}}`: a reference to the CRM's own variable, so there's one token in one place.
+   - `CRM_LEAD_URL` is optional; the default is `https://crm.matematikamarkazi.uz/api/veb-sayt/lid/`.
+3. Settings → Networking → Custom Domain: add `matematikamarkazi.uz` and `www.matematikamarkazi.uz`, then create the DNS records Railway shows (a CNAME, plus a TXT record if it asks for one).
+4. Leave the `crm` records and the mail (MX) records unchanged.
 
 ## Notes
 

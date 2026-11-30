@@ -3,9 +3,10 @@
   "private": true,
   "description": "One-page site for MATEMATIKA MARKAZI, Samarkand — matematikamarkazi.uz",
   "scripts": {
-    "build": "node build.cjs",
-    "build:prod": "node build.cjs --strict",
-    "serve": "node build.cjs && python3 -m http.server 8080 --directory dist"
+    "build": "node build.cjs --strict",
+    "build:dev": "node build.cjs",
+    "start": "node server.cjs",
+    "dev": "node build.cjs && node server.cjs"
   },
-  "engines": { "node": ">=18" }
+  "engines": { "node": ">=20" }
 }

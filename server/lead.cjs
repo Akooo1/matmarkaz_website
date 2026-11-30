@@ -1,9 +1,9 @@
-/* Vercel function: POST /api/lead
-   Receives the sign-up form from the page and forwards it to the CRM
-   (Akooo1/math_cntr_crm, POST /api/veb-sayt/lid/). The CRM token stays here, on the server.
+/* POST /api/lead — receives the sign-up form from the page and forwards it to the CRM
+   (Akooo1/math_cntr_crm, POST /api/veb-sayt/lid/). The CRM token stays on the server.
 
-   Environment (Vercel → Project → Settings → Environment Variables):
-     WEBSITE_LEAD_TOKEN  same value as WEBSITE_LEAD_TOKEN on the CRM's Railway `web` service
+   Environment (Railway → website service → Variables):
+     WEBSITE_LEAD_TOKEN  same value as WEBSITE_LEAD_TOKEN on the CRM's `web` service
+                         (in the same Railway project: ${{web.WEBSITE_LEAD_TOKEN}})
      CRM_LEAD_URL        optional, default https://crm.matematikamarkazi.uz/api/veb-sayt/lid/ */
 'use strict';
 

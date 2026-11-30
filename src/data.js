@@ -3,7 +3,7 @@
    Text that differs by language lives in src/i18n.js.
    ===================================================================== */
 
-// Sign-up form endpoint: the Vercel function api/lead.js, which forwards to the CRM
+// Sign-up form endpoint: server.cjs → server/lead.cjs, which forwards to the CRM
 // (crm.matematikamarkazi.uz) with the token. Set to '' to only log the payload (dev).
 const ENDPOINT_URL = '/api/lead';
 
